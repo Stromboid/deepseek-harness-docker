@@ -17,6 +17,13 @@
 溯源方式：镜像 OCI 标签 `io.deepseek.upstream.*` / `io.deepseek.packaging.*`、
 本目录 `UPSTREAM_VERSION` 与 `PACKAGING_REVISION`、以及 git 标签 `upstream/<打包版本>`。
 
+## 0.4.0-alpha.2-r1
+- 打包版本：`0.4.0-alpha.2-r1`（上游发新版本，修订号重置为 1）
+- 上游 tag：`dsh-v0.4.0-alpha.2`
+- 上游 commit：`22f5e5ba5fe4990824a6d5101e75d752763d9ac0`
+- npm 版本：`0.4.0-alpha.2`
+- 封装时间：2026-12-26
+
 ## 0.4.0-alpha.1-r1
 - 打包版本：`0.4.0-alpha.1-r1`（上游发新版本，修订号重置为 1）
 - 上游 tag：`dsh-v0.4.0-alpha.1`
